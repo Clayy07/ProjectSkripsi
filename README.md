@@ -1,6 +1,4 @@
-# Hybrid Text Summarization Berita Bahasa Indonesia (TextRank + IndoSBERT → mT5-base + LoRA)
-
-Repository penelitian dan aplikasi web **Model Hybrid Text Summarization** untuk berita online Bahasa Indonesia menggunakan konfigurasi terbaik **B5 Epoch 5 (`checkpoint-3125`)**.
+# Model Hybrid Text Summarization Integrasi TextRank dengan mT5 Untuk Berita Online Bahasa Indonesia
 
 - **Demo Live:** https://claywowor.tiunima.web.id
 - **Tahap 1 (Ekstraktif):** TextRank berbasis representasi semantik IndoSBERT (`firqaaa/indo-sentence-bert-base`) dengan *Soft Personalized PageRank* (`γ = 0.75`, `d = 0.85`, Top-k adaptif `60%`, `min = 3`, `maks = 10` kalimat).
