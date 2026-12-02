@@ -58,7 +58,3 @@ Panduan lengkap tersedia di [`dashboard/README.md`](./dashboard/README.md). Seca
      ```
 
 ---
-
-## Catatan Dataset & Base Model
-
-- Dataset mentah **Liputan6** dan bobot dasar **`google/mt5-base`** tidak disertakan langsung di repository karena ukuran file yang besar; base model dan embedder (`firqaaa/indo-sentence-bert-base`) diunduh otomatis dari Hugging Face saat backend pertama kali dijalankan.
