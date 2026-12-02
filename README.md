@@ -19,8 +19,8 @@
 │   └── README.md                      # Panduan detail setup dashboard
 └── FINAL_PROJECT/                     # Notebook final B5 Epoch 5, ablasi, & evaluasi
     ├── PreprocessingLiputan6.ipynb
-    ├── extractive-textrank-indosbert-b5_output.ipynb
-    ├── TrainingmT5_LoRA_B5_Epoch5_Ready.ipynb
+    ├── Extractive TextRank-IndoSBERT.ipynb
+    ├── TrainingmT5-LoRA.ipynb
     ├── Evaluasi_Baseline_B5_Epoch5_Ready.ipynb
     ├── uji_ablasi_oracle.py
     └── mt5_lora_b5_output/            # Hasil metrik evaluasi, prediksi, & grafik training
