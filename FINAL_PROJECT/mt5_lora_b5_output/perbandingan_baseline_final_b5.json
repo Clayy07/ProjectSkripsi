@@ -1,0 +1,42 @@
+[
+  {
+    "Skenario Model": "1. TextRank Murni (TF-IDF)",
+    "ROUGE-1": 0.2784,
+    "ROUGE-2": 0.1308,
+    "ROUGE-L": 0.2175,
+    "BERTScore-F1": 0.7286,
+    "Mean Token mT5": "-",
+    ">512 Token (%)": "-",
+    "Waktu Latih (menit)": "-"
+  },
+  {
+    "Skenario Model": "2. mT5-base Murni (LoRA, source_text)",
+    "ROUGE-1": 0.3898,
+    "ROUGE-2": 0.2161,
+    "ROUGE-L": 0.3234,
+    "BERTScore-F1": 0.7679,
+    "Mean Token mT5": 397.3,
+    ">512 Token (%)": 13.2,
+    "Waktu Latih (menit)": 347.6
+  },
+  {
+    "Skenario Model": "3a. Hybrid Lama A1 (30%, min=2, max=5, Tanpa Bias)",
+    "ROUGE-1": 0.3078,
+    "ROUGE-2": 0.1528,
+    "ROUGE-L": 0.2613,
+    "BERTScore-F1": 0.7324,
+    "Mean Token mT5": 124.7,
+    ">512 Token (%)": 0.0,
+    "Waktu Latih (menit)": 317.6
+  },
+  {
+    "Skenario Model": "3b. Hybrid Baru B5 (60%, min=3, max=10, Soft PPR-0.75)",
+    "ROUGE-1": 0.3838,
+    "ROUGE-2": 0.2107,
+    "ROUGE-L": 0.3195,
+    "BERTScore-F1": 0.7654,
+    "Mean Token mT5": 238.1,
+    ">512 Token (%)": 0.05,
+    "Waktu Latih (menit)": 306.97
+  }
+]

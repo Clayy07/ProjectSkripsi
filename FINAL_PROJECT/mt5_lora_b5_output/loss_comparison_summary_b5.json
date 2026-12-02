@@ -1,0 +1,9 @@
+{
+  "config": "B5 (Soft PPR-0.75, 60%, min=3, max=10)",
+  "training_loss_final": 1.5927,
+  "training_perplexity": 4.92,
+  "validation_loss_final": 1.9563,
+  "validation_perplexity": 7.07,
+  "samples_evaluated_train": 2000,
+  "samples_evaluated_val": 2000
+}

@@ -1,0 +1,12 @@
+{
+  "model": "Hybrid Baru B5 (TextRank IndoSBERT Soft PPR-0.75 [60%, min=3, max=10] + mT5-base LoRA)",
+  "ROUGE-1": 0.38384540010961227,
+  "ROUGE-2": 0.21065033112935458,
+  "ROUGE-L": 0.31948027389581224,
+  "BERTScore-P": 0.7541634440422058,
+  "BERTScore-R": 0.777650773525238,
+  "BERTScore-F1": 0.7654045224189758,
+  "mean_input_tokens": 238.1375,
+  "pct_over_512_tokens": 0.05,
+  "train_runtime_minutes": 306.97
+}

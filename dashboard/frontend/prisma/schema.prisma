@@ -1,0 +1,32 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Summary {
+  id                 String   @id @default(cuid())
+  inputType          String   @default("text") // "text" | "url"
+  sourceUrl          String?
+  originalText       String   @db.Text
+  originalWordCount  Int
+  cleanedText        String   @db.Text
+  nSentences         Int
+  sentences          String[]
+  extractedText      String   @db.Text
+  extractedWordCount Int
+  extractedIndices   Int[]
+  extractedScores    Float[]
+  extractionTime     Float
+  summary            String   @db.Text
+  summaryWordCount   Int
+  abstractionTime    Float
+  compressionRatio   Float
+  totalTime          Float
+  createdAt          DateTime @default(now())
+
+  @@index([createdAt(sort: Desc)])
+}

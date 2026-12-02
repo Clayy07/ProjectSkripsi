@@ -1,0 +1,51 @@
+# ==============================================================================
+# Git Ignore — Hybrid Text Summarization (TextRank + IndoSBERT -> mT5 + LoRA B5)
+# Hanya melacak folder wajib: dashboard/ dan FINAL_PROJECT/ (beserta README.md)
+# ==============================================================================
+
+# Ignore semua file & folder di root secara default, lalu whitelist folder wajib
+/*
+!/.gitignore
+!/README.md
+!/dashboard/
+!/FINAL_PROJECT/
+
+# --- Secrets & Environment ---
+.env
+.env.local
+.env.*.local
+dashboard/frontend/.env
+!dashboard/frontend/.env.example
+
+# --- Python Cache & Virtual Environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- Node.js / Next.js Build & Dependencies ---
+node_modules/
+.next/
+out/
+build/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+
+# --- Model Checkpoint Mentah, Arsip, & File Non-Kode di FINAL_PROJECT ---
+FINAL_PROJECT/results.zip
+FINAL_PROJECT/mt5_lora_b5_output/checkpoints_b5/
+FINAL_PROJECT/mt5_lora_b5_output/mt5_lora_b5_final/
+FINAL_PROJECT/__results___files/
+FINAL_PROJECT/__huggingface_repos__.json
+FINAL_PROJECT/*.docx
+
+# --- OS / IDE ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
