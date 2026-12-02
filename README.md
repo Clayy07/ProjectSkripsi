@@ -17,9 +17,9 @@
 │   ├── run_dashboard.ps1              # Script menjalankan backend & frontend (Windows)
 │   ├── JALANKAN_DASHBOARD.bat         # Launcher cepat Windows
 │   └── README.md                      # Panduan detail setup dashboard
-└── FINAL_PROJECT/                     # Notebook eksperimen, training, & evaluasi
+└── FINAL_PROJECT/                     # Notebook final B5 Epoch 5, ablasi, & evaluasi
     ├── PreprocessingLiputan6.ipynb
-    ├── Extractive_TextRank_IndoSBERT_B5.ipynb
+    ├── extractive-textrank-indosbert-b5_output.ipynb
     ├── TrainingmT5_LoRA_B5_Epoch5_Ready.ipynb
     ├── Evaluasi_Baseline_B5_Epoch5_Ready.ipynb
     ├── uji_ablasi_oracle.py

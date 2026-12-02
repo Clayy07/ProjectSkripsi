@@ -1,6 +1,6 @@
 # ==============================================================================
 # Git Ignore — Hybrid Text Summarization (TextRank + IndoSBERT -> mT5 + LoRA B5)
-# Hanya melacak folder wajib: dashboard/ dan FINAL_PROJECT/ (beserta README.md)
+# Hanya melacak file final yang benar-benar digunakan pada dashboard/ & FINAL_PROJECT/
 # ==============================================================================
 
 # Ignore semua file & folder di root secara default, lalu whitelist folder wajib
@@ -36,7 +36,30 @@ build/
 next-env.d.ts
 npm-debug.log*
 
-# --- Model Checkpoint Mentah, Arsip, & File Non-Kode di FINAL_PROJECT ---
+# --- File Tidak Terpakai di dashboard/ ---
+dashboard/backend/database/
+dashboard/frontend/AGENTS.md
+dashboard/frontend/CLAUDE.md
+dashboard/frontend/check_db.js
+dashboard/frontend/public/file.svg
+dashboard/frontend/public/globe.svg
+dashboard/frontend/public/next.svg
+dashboard/frontend/public/vercel.svg
+dashboard/frontend/public/window.svg
+dashboard/frontend/src/context/
+dashboard/frontend/src/fonts/
+
+# --- Notebook Lama, Duplikat, Checkpoint, & Arsip di FINAL_PROJECT/ ---
+FINAL_PROJECT/Extractive_TextRank_IndoSBERT.ipynb
+FINAL_PROJECT/Extractive_TextRank_IndoSBERT_B5.ipynb
+FINAL_PROJECT/TrainingmT5_LoRA.ipynb
+FINAL_PROJECT/TrainingmT5_LoRA_B5.ipynb
+FINAL_PROJECT/trainingmt5-output.ipynb
+FINAL_PROJECT/Evaluasi_Baseline.ipynb
+FINAL_PROJECT/Evaluasi_Baseline_FullFT_B5.ipynb
+FINAL_PROJECT/Evaluasi_Baseline_JEKIN.ipynb
+FINAL_PROJECT/training_loss_step_epoch.png
+FINAL_PROJECT/training_loss_b5_step_epoch.png
 FINAL_PROJECT/results.zip
 FINAL_PROJECT/mt5_lora_b5_output/checkpoints_b5/
 FINAL_PROJECT/mt5_lora_b5_output/mt5_lora_b5_final/
